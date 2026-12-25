@@ -1,5 +1,3 @@
-<img src="assets/icon.svg" width="64" height="64" alt="">
-
 # t3-onedev
 
 Use OneDev from stock T3 Code through its **Forgejo / Gitea** provider.
